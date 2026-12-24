@@ -1,0 +1,10 @@
+# web-starter (simon-neu2) local ignores
+node_modules/
+dist/
+.DS_Store
+tmp/
+.direnv/
+.idea/
+*.swo
+coverage/
+*.log
